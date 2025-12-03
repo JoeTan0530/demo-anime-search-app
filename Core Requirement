@@ -1,0 +1,23 @@
+### Core Stack:
+
+- React 18 or higher
+- React hooks only (no class components)
+- TypeScript
+- react-router-dom for navigation
+- Redux for state management
+- UI library of your choice
+- Single Page App only (no Next.js)
+
+### Functionality:
+
+- Server-side pagination on the search page
+- Instant search with debouncing (see details below)
+- Must use redux for state management
+
+## Instant Search Implementation
+
+The search bar should work without requiring users to press Enter or click a button:
+
+- Debounce API calls to 250ms intervals to avoid excessive requests
+- Cancel any in-flight API requests if the user continues typing
+- This prevents making calls on every keystroke while keeping search responsive
